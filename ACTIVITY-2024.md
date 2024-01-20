@@ -5,3 +5,4 @@ Project activity and notes recorded through 2024.
 - 2024-01-03 - Activity log update #1
 - 2024-01-06 - Activity log update #2
 - 2024-01-08 - Activity log update #3
+- 2024-01-20 - Activity log update #4
